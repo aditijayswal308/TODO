@@ -1,0 +1,154 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: 0.3s;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+}
+
+:root {
+  --bg: #f6f8fa;
+  --card: #ffffff;
+  --text: #333;
+  --accent: #6c63ff;
+}
+
+body.dark {
+  --bg: #121212;
+  --card: #1e1e1e;
+  --text: #e0e0e0;
+  --accent: #bb86fc;
+}
+
+.app {
+  background: var(--card);
+  width: 90%;
+  max-width: 450px;
+  border-radius: 25px;
+  padding: 2rem;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#themeToggle {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 0.5rem 0.8rem;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+#quote {
+  margin: 1rem 0;
+  font-style: italic;
+  color: var(--accent);
+  font-size: 0.9rem;
+}
+
+.input-section {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 0.6rem;
+  border: 2px solid var(--accent);
+  border-radius: 10px;
+  outline: none;
+  background: transparent;
+  color: var(--text);
+}
+
+#addBtn {
+  padding: 0.6rem 1rem;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.filters {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 1rem;
+}
+
+.filter {
+  background: transparent;
+  border: 2px solid var(--accent);
+  padding: 0.4rem 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.filter.active, .filter:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+ul {
+  list-style: none;
+  text-align: left;
+}
+
+li {
+  background: #f1f1f1;
+  margin: 0.5rem 0;
+  padding: 0.7rem;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  animation: fadeIn 0.3s ease;
+}
+
+body.dark li {
+  background: #2a2a2a;
+}
+
+li.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+li button {
+  background: crimson;
+  border: none;
+  color: white;
+  padding: 0.3rem 0.6rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+footer {
+  margin-top: 1rem;
+  font-size: 0.8rem;
+  color: gray;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
